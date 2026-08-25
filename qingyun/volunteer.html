@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>志愿者中心 - 青耘帮扶站</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;600;700&family=Noto+Sans+SC:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="volunteer">
+
+<!-- ===== 导航栏 ===== -->
+<header class="site-header">
+  <nav class="nav-bar">
+    <a href="index.html" class="brand">
+      <svg class="brand-logo" viewBox="0 0 44 44" fill="none">
+        <circle cx="22" cy="22" r="21" fill="#E6F2EC"/>
+        <path d="M22 9c-1.2 4.5-4.5 6.8-8 8 3.5 1.2 6.8 3.5 8 8 1.2-4.5 4.5-6.8 8-8-3.5-1.2-6.8-3.5-8-8z" fill="#4F8E78"/>
+        <path d="M13 29c2.5-1.2 5-1.2 9 0s6.5 1.2 9 0" stroke="#4F8E78" stroke-width="2.2" stroke-linecap="round" fill="none"/>
+        <path d="M15 34c1.8-1.2 4-1.2 7 0s5.2 1.2 7 0" stroke="#C9A66B" stroke-width="2.2" stroke-linecap="round" fill="none"/>
+      </svg>
+      青耘帮扶站
+    </a>
+    <div class="nav-menu" id="navMenu">
+      <a href="index.html" data-page="home">首页</a>
+      <a href="service.html" data-page="service">服务大厅</a>
+      <a href="policy.html" data-page="policy">政策专栏</a>
+      <a href="tools.html" data-page="tools">助老工具</a>
+      <a href="volunteer.html" data-page="volunteer" class="active">志愿者中心</a>
+      <a href="about.html" data-page="about">项目介绍</a>
+      <a href="contact.html" data-page="contact">联系我们</a>
+    </div>
+    <div class="nav-actions">
+      <button class="font-toggle" onclick="location.href='tools.html#fontTool'">
+        <svg viewBox="0 0 24 24" fill="none"><path d="M4 7h16M4 12h10M4 17h16" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg>
+        字体大小
+      </button>
+      <button class="nav-toggle" id="navToggle" aria-label="菜单">☰</button>
+    </div>
+  </nav>
+</header>
+
+<!-- ===== 页面标题区 ===== -->
+<section class="page-banner">
+  <div class="container">
+    <h1>志愿者中心</h1>
+    <p>用青春温度温暖银发日常，欢迎加入我们的助老志愿队伍</p>
+  </div>
+</section>
+
+<!-- ===== 志愿者介绍 ===== -->
+<section>
+  <div class="container">
+    <div class="section-head">
+      <span class="section-eyebrow">ABOUT VOLUNTEERS</span>
+      <h2 class="section-title">我们的志愿者</h2>
+      <p class="section-desc">由在校大学生与职教学生组成，兼具人文关怀与专业服务能力。</p>
+    </div>
+    <div class="volunteer-info">
+      <!-- 左侧：团队插画 -->
+      <div class="hero-art">
+        <svg viewBox="0 0 520 440" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="260" cy="220" r="200" fill="#E6F2EC" opacity=".55"/>
+          <circle cx="260" cy="220" r="158" fill="#FFFFFF" opacity=".5"/>
+          <!-- 草地 -->
+          <path d="M70 320c35-28 68-28 100 0 38-32 72-32 110 0 32-26 62-26 94 0v36H70z" fill="#A4D4C2" opacity=".5"/>
+          <path d="M95 328c28-20 55-20 82 0 32-24 58-24 90 0 26-20 52-20 78 0v28H95z" fill="#6FAE9B" opacity=".4"/>
+          <circle cx="420" cy="108" r="34" fill="#E8D8B5" opacity=".7"/>
+
+          <!-- 志愿者1（左） -->
+          <g transform="translate(96,160)">
+            <path d="M22 104c0-26 16-44 42-44s42 18 42 44z" fill="#4F8E78"/>
+            <circle cx="64" cy="44" r="24" fill="#F5E0CC"/>
+            <path d="M40 38c3-18 14-26 24-26 12 0 20 8 23 20-6-5-13-7-23-7-10 0-18 3-24 13z" fill="#4A3C2A"/>
+            <circle cx="55" cy="46" r="2.8" fill="#3A4640"/>
+            <circle cx="73" cy="46" r="2.8" fill="#3A4640"/>
+            <path d="M57 55c2 3 9 3 11 0" stroke="#3A4640" stroke-width="2.2" stroke-linecap="round" fill="none"/>
+            <circle cx="50" cy="52" r="3.8" fill="#F2B8A0" opacity=".5"/>
+            <circle cx="78" cy="52" r="3.8" fill="#F2B8A0" opacity=".5"/>
+            <path d="M40 92l-10 30c2 3 6 4 10 2l8-26" fill="#6FAE9B"/>
+          </g>
+
+          <!-- 志愿者2（中，稍高） -->
+          <g transform="translate(218,140)">
+            <path d="M24 118c0-28 17-48 45-48s45 20 45 48z" fill="#6FAE9B"/>
+            <circle cx="69" cy="44" r="25" fill="#F5E0CC"/>
+            <path d="M44 36c3-19 16-28 28-28 13 0 22 9 25 22-7-6-15-8-26-8-11 0-20 3-27 13z" fill="#3A2A1A"/>
+            <circle cx="60" cy="46" r="2.8" fill="#3A4640"/>
+            <circle cx="79" cy="46" r="2.8" fill="#3A4640"/>
+            <path d="M62 55c2 3 10 3 12 0" stroke="#3A4640" stroke-width="2.2" stroke-linecap="round" fill="none"/>
+            <circle cx="55" cy="52" r="3.8" fill="#F2B8A0" opacity=".5"/>
+            <circle cx="84" cy="52" r="3.8" fill="#F2B8A0" opacity=".5"/>
+            <path d="M44 6c4-4 12-4 16 0-4 4-12 4-16 0z" fill="#C9A66B"/>
+          </g>
+
+          <!-- 志愿者3（右） -->
+          <g transform="translate(338,164)">
+            <path d="M22 102c0-25 16-42 40-42s40 17 40 42z" fill="#4F8E78"/>
+            <circle cx="62" cy="42" r="23" fill="#F5E0CC"/>
+            <path d="M39 36c3-17 13-25 23-25 11 0 19 8 22 19-6-5-13-7-22-7-9 0-17 3-23 13z" fill="#5A4636"/>
+            <circle cx="54" cy="44" r="2.8" fill="#3A4640"/>
+            <circle cx="71" cy="44" r="2.8" fill="#3A4640"/>
+            <path d="M56 52c2 3 9 3 11 0" stroke="#3A4640" stroke-width="2.2" stroke-linecap="round" fill="none"/>
+            <circle cx="49" cy="50" r="3.6" fill="#F2B8A0" opacity=".5"/>
+            <circle cx="76" cy="50" r="3.6" fill="#F2B8A0" opacity=".5"/>
+            <path d="M86 90l10 28c-2 3-6 4-10 2l-8-24" fill="#6FAE9B"/>
+          </g>
+
+          <!-- 中间爱心 -->
+          <g transform="translate(253,236)">
+            <path d="M0 9C0 3 3 0 8 0c5 0 8 3 8 9 0 9-8 18-8 18S0 18 0 9z" fill="#E8867A" opacity=".92"/>
+            <path d="M3 10C3 6 5 4 8 4" stroke="#fff" stroke-width="1.6" stroke-linecap="round" fill="none" opacity=".6"/>
+          </g>
+
+          <!-- 草地小花 -->
+          <path d="M120 362c4-8 8-8 12 0M150 362c4-8 8-8 12 0M345 362c4-8 8-8 12 0M375 362c4-8 8-8 12 0" stroke="#6FAE9B" stroke-width="3" stroke-linecap="round" opacity=".6"/>
+          <path d="M180 88c9-2 17 0 21 9-9 2-17 0-21-9z" fill="#6FAE9B" opacity=".6"/>
+          <path d="M330 68c-7 4-11 13-6 21 6-4 11-13 6-21z" fill="#A4D4C2" opacity=".6"/>
+        </svg>
+      </div>
+
+      <!-- 右侧：团队信息 -->
+      <div class="team-info">
+        <h3>青春助老，知行合一</h3>
+        <p>青耘帮扶站志愿者团队由在校大学生与职教学生联合组建，定期对接社区开展银发群体需求调研与助老实践。</p>
+        <p>我们以公益初心为驱动，将课堂所学转化为真实的社区服务，用青春温度温暖银发生活。</p>
+        <div class="volunteer-stats">
+          <div class="vs-item">
+            <div class="num">—</div>
+            <div class="lbl">注册志愿者</div>
+          </div>
+          <div class="vs-item">
+            <div class="num">—</div>
+            <div class="lbl">服务时长</div>
+          </div>
+          <div class="vs-item">
+            <div class="num">—</div>
+            <div class="lbl">附近社区</div>
+          </div>
+        </div>
+        <!-- 定位组件 -->
+        <div class="location-widget">
+          <svg class="loc-pin" viewBox="0 0 48 48" fill="none">
+            <path d="M24 6c-7 0-12 5-12 12 0 9 12 22 12 22s12-13 12-22c0-7-5-12-12-12z" fill="#A4D4C2" stroke="#4F8E78" stroke-width="2.4"/>
+            <circle cx="24" cy="18" r="5" fill="#fff" stroke="#4F8E78" stroke-width="2"/>
+            <circle cx="24" cy="18" r="2" fill="#C9A66B"/>
+          </svg>
+          <div class="loc-content">
+            <h4>附近社区定位</h4>
+            <p id="locStatus">点击按钮获取您的位置，查看附近社区服务点</p>
+            <div id="locResult" class="loc-result"></div>
+          </div>
+          <button class="btn btn-primary btn-lg" id="locBtn">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M12 2C8 2 5 5 5 9c0 5 7 13 7 13s7-8 7-13c0-4-3-7-7-7z" stroke="#fff" stroke-width="2" fill="none"/><circle cx="12" cy="9" r="2.5" fill="#fff"/></svg>
+            定位附近社区
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 志愿者风采 ===== -->
+<section class="bg-beige">
+  <div class="container">
+    <div class="section-head">
+      <span class="section-eyebrow">VOLUNTEERS</span>
+      <h2 class="section-title">志愿者风采</h2>
+      <p class="section-desc">充满热情的同学，共同守护银发幸福。</p>
+    </div>
+    <div class="team-grid">
+      <!-- 徐同学 -->
+      <div class="team-member">
+        <svg class="tm-avatar" viewBox="0 0 96 96" fill="none">
+          <circle cx="48" cy="48" r="48" fill="#E6F2EC"/>
+          <circle cx="48" cy="38" r="16" fill="#F5E0CC"/>
+          <path d="M32 38c2-12 8-18 16-18s14 6 16 18c-5-5-10-7-16-7s-11 2-16 7z" fill="#4A3C2A"/>
+          <path d="M22 86c0-14 12-24 26-24s26 10 26 24z" fill="#4F8E78"/>
+          <circle cx="42" cy="38" r="2.4" fill="#3A4640"/>
+          <circle cx="54" cy="38" r="2.4" fill="#3A4640"/>
+          <path d="M44 46c2 2 6 2 8 0" stroke="#3A4640" stroke-width="2" stroke-linecap="round" fill="none"/>
+        </svg>
+        <h4>徐同学</h4>
+        <p>负责老年人陪伴服务与需求调研，擅长沟通倾听</p>
+      </div>
+      <!-- 刘同学 -->
+      <div class="team-member">
+        <svg class="tm-avatar" viewBox="0 0 96 96" fill="none">
+          <circle cx="48" cy="48" r="48" fill="#F6CFC8"/>
+          <circle cx="48" cy="38" r="16" fill="#F5E0CC"/>
+          <path d="M32 38c2-12 8-18 16-18s14 6 16 18c-5-5-10-7-16-7s-11 2-16 7z" fill="#5A4636"/>
+          <path d="M22 86c0-14 12-24 26-24s26 10 26 24z" fill="#E8867A"/>
+          <circle cx="42" cy="38" r="2.4" fill="#3A4640"/>
+          <circle cx="54" cy="38" r="2.4" fill="#3A4640"/>
+          <path d="M44 46c2 2 6 2 8 0" stroke="#3A4640" stroke-width="2" stroke-linecap="round" fill="none"/>
+          <path d="M40 64h16M48 56v16" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
+        </svg>
+        <h4>刘同学</h4>
+        <p>负责健康咨询与照护指导，具备护理知识</p>
+      </div>
+      <!-- 李同学 -->
+      <div class="team-member">
+        <svg class="tm-avatar" viewBox="0 0 96 96" fill="none">
+          <circle cx="48" cy="48" r="48" fill="#E8D8B5"/>
+          <circle cx="48" cy="38" r="16" fill="#F5E0CC"/>
+          <path d="M32 38c2-12 8-18 16-18s14 6 16 18c-5-5-10-7-16-7s-11 2-16 7z" fill="#3A2A1A"/>
+          <path d="M22 86c0-14 12-24 26-24s26 10 26 24z" fill="#C9A66B"/>
+          <circle cx="42" cy="38" r="2.4" fill="#3A4640"/>
+          <circle cx="54" cy="38" r="2.4" fill="#3A4640"/>
+          <path d="M44 46c2 2 6 2 8 0" stroke="#3A4640" stroke-width="2" stroke-linecap="round" fill="none"/>
+          <path d="M43 58l10 6-10 6z" fill="#fff"/>
+        </svg>
+        <h4>李同学</h4>
+        <p>负责数字适老课堂制作与反诈科普宣传</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 志愿报名 ===== -->
+<section>
+  <div class="container">
+    <div class="section-head">
+      <span class="section-eyebrow">JOIN US</span>
+      <h2 class="section-title">志愿报名</h2>
+      <p class="section-desc">欢迎有爱心的同学加入我们，一起为银发群体送去温暖。</p>
+    </div>
+    <div class="volunteer-info">
+      <!-- 左侧：报名说明 -->
+      <div class="signup-intro">
+        <h3>为什么要加入我们</h3>
+        <ul class="policy-points">
+          <li>积累志愿服务时长，记录青春公益足迹</li>
+          <li>锻炼社会实践能力，提升沟通与协作素养</li>
+          <li>对接社区实地调研，深入了解银发群体需求</li>
+          <li>为银发群体做实事，传递青春温度与关怀</li>
+        </ul>
+        <div class="contact-info-card">
+          <svg class="ci-icon" viewBox="0 0 56 56" fill="none">
+            <rect x="14" y="8" width="28" height="40" rx="5" fill="#fff" stroke="#4F8E78" stroke-width="2.5"/>
+            <path d="M20 18h16M20 26h16M20 34h10" stroke="#6FAE9B" stroke-width="2.5" stroke-linecap="round"/>
+            <circle cx="42" cy="40" r="10" fill="#C9A66B"/>
+            <path d="M42 36v8M38 40h8" stroke="#fff" stroke-width="2.2" stroke-linecap="round"/>
+          </svg>
+          <div>
+            <h4>报名咨询</h4>
+            <p>电话：***（工作日 9:00-17:00）<br>邮箱：***</p>
+          </div>
+        </div>
+        <div class="contact-info-card">
+          <svg class="ci-icon" viewBox="0 0 56 56" fill="none">
+            <path d="M28 6L10 16v14c0 11 8 20 18 24 10-4 18-13 18-24V16z" fill="#fff" stroke="#4F8E78" stroke-width="2.5"/>
+            <path d="M19 27c3-3 7-3 9 0 3-3 7-3 9 0" stroke="#6FAE9B" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+            <circle cx="28" cy="34" r="3.5" fill="#C9A66B"/>
+          </svg>
+          <div>
+            <h4>线下报名点</h4>
+            <p>地址：辽宁机电职业技术学院<br>青耘帮扶站志愿服务台</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- 右侧：报名表单 -->
+      <div class="contact-form-card">
+        <form id="signupForm" novalidate>
+          <div class="form-success" id="signupSuccess">✓ 报名提交成功！我们会尽快与您联系。</div>
+          <div class="form-group">
+            <label class="form-label" for="suName">姓名 <span class="req">*</span></label>
+            <input type="text" id="suName" name="name" class="form-input" placeholder="请输入您的姓名">
+            <div class="form-error" id="nameErr">请输入姓名</div>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="suPhone">联系电话 <span class="req">*</span></label>
+            <input type="tel" id="suPhone" name="phone" class="form-input" placeholder="请输入手机号码">
+            <div class="form-error" id="phoneErr">请输入正确的11位手机号</div>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="suMajor">就读专业</label>
+            <select id="suMajor" name="major" class="form-select">
+              <option value="">请选择专业</option>
+              <option value="social">社会工作</option>
+              <option value="nursing">护理康养</option>
+              <option value="ecom">电子商务</option>
+              <option value="media">数字媒体</option>
+              <option value="other">其他</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="suTime">可服务时间</label>
+            <select id="suTime" name="time" class="form-select">
+              <option value="">请选择时间</option>
+              <option value="weekday">工作日</option>
+              <option value="weekend">周末</option>
+              <option value="any">均可</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="suIntent">服务意向</label>
+            <select id="suIntent" name="intent" class="form-select">
+              <option value="">请选择意向</option>
+              <option value="online">线上陪伴</option>
+              <option value="class">数字课堂</option>
+              <option value="anti">反诈宣讲</option>
+              <option value="survey">社区调研</option>
+              <option value="other">其他</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="suIntro">个人简介</label>
+            <textarea id="suIntro" name="intro" class="form-textarea" placeholder="简单介绍自己及服务意愿（选填）"></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-lg btn-block">提交报名</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 服务记录 ===== -->
+<section class="bg-green">
+  <div class="container">
+    <div class="section-head">
+      <span class="section-eyebrow">RECORDS</span>
+      <h2 class="section-title">服务记录</h2>
+      <p class="section-desc">每一次服务，都是一份温暖的传递。</p>
+    </div>
+    <div class="record-list">
+      <div class="record-item">
+        <div class="ri-badge">1</div>
+        <div class="ri-info">
+          <div class="ri-title">社区老人数字技能一对一教学</div>
+          <div class="ri-meta">2026年8月</div>
+        </div>
+      </div>
+      <div class="record-item">
+        <div class="ri-badge">2</div>
+        <div class="ri-info">
+          <div class="ri-title">空巢老人上门陪伴服务</div>
+          <div class="ri-meta">2026年8月</div>
+        </div>
+      </div>
+      <div class="record-item">
+        <div class="ri-badge">3</div>
+        <div class="ri-info">
+          <div class="ri-title">社区反诈知识宣讲活动</div>
+          <div class="ri-meta">2026年7月</div>
+        </div>
+      </div>
+      <div class="record-item">
+        <div class="ri-badge">4</div>
+        <div class="ri-info">
+          <div class="ri-title">老年人健康知识咨询</div>
+          <div class="ri-meta">2026年7月</div>
+        </div>
+      </div>
+      <div class="record-item">
+        <div class="ri-badge">5</div>
+        <div class="ri-info">
+          <div class="ri-title">适老化改造入户调研</div>
+          <div class="ri-meta">2026年6月</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 页脚 ===== -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-slogan">响应国家银发经济政策 · 守护居家老年幸福晚年</div>
+    <div class="footer-sub">青耘帮扶站 — 让青春的温度，温暖每一个银发日常</div>
+    <div class="footer-links">
+      <a href="index.html">首页</a>
+      <a href="service.html">服务大厅</a>
+      <a href="policy.html">政策专栏</a>
+      <a href="tools.html">助老工具</a>
+      <a href="volunteer.html">志愿者中心</a>
+      <a href="about.html">项目介绍</a>
+      <a href="contact.html">联系我们</a>
+    </div>
+    <div class="footer-copy">© 2026 青耘帮扶站 · 大学生创新创业大赛参赛项目 · 本网站仅用于赛事展示</div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

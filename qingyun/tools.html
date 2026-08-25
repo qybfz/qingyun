@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>助老工具 - 青耘帮扶站</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;600;700&family=Noto+Sans+SC:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="tools">
+
+<!-- ===== 导航栏 ===== -->
+<header class="site-header">
+  <nav class="nav-bar">
+    <a href="index.html" class="brand">
+      <svg class="brand-logo" viewBox="0 0 44 44" fill="none">
+        <circle cx="22" cy="22" r="21" fill="#E6F2EC"/>
+        <path d="M22 9c-1.2 4.5-4.5 6.8-8 8 3.5 1.2 6.8 3.5 8 8 1.2-4.5 4.5-6.8 8-8-3.5-1.2-6.8-3.5-8-8z" fill="#4F8E78"/>
+        <path d="M13 29c2.5-1.2 5-1.2 9 0s6.5 1.2 9 0" stroke="#4F8E78" stroke-width="2.2" stroke-linecap="round" fill="none"/>
+        <path d="M15 34c1.8-1.2 4-1.2 7 0s5.2 1.2 7 0" stroke="#C9A66B" stroke-width="2.2" stroke-linecap="round" fill="none"/>
+      </svg>
+      青耘帮扶站
+    </a>
+    <div class="nav-menu" id="navMenu">
+      <a href="index.html" data-page="home">首页</a>
+      <a href="service.html" data-page="service">服务大厅</a>
+      <a href="policy.html" data-page="policy">政策专栏</a>
+      <a href="tools.html" data-page="tools" class="active">助老工具</a>
+      <a href="volunteer.html" data-page="volunteer">志愿者中心</a>
+      <a href="about.html" data-page="about">项目介绍</a>
+      <a href="contact.html" data-page="contact">联系我们</a>
+    </div>
+    <div class="nav-actions">
+      <button class="font-toggle" onclick="location.href='tools.html#fontTool'">
+        <svg viewBox="0 0 24 24" fill="none"><path d="M4 7h16M4 12h10M4 17h16" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg>
+        字体大小
+      </button>
+      <button class="nav-toggle" id="navToggle" aria-label="菜单">☰</button>
+    </div>
+  </nav>
+</header>
+
+<!-- ===== 页面标题区 ===== -->
+<section class="page-banner">
+  <div class="container">
+    <h1>助老工具</h1>
+    <p>大按钮、大字体，简单好用，专为老年朋友设计</p>
+  </div>
+</section>
+
+<!-- ===== 三大工具 ===== -->
+<section>
+  <div class="container">
+    <div class="section-head">
+      <span class="section-eyebrow">TOOLS</span>
+      <h2 class="section-title">实用助老小工具</h2>
+      <p class="section-desc">全部大按钮交互，操作简单，帮助老年人解决日常小问题。</p>
+    </div>
+    <div class="tool-grid">
+
+      <!-- 工具1：简易计算器 -->
+      <div class="tool-panel">
+        <h3>简易计算器</h3>
+        <p class="tool-desc">大号按键，帮您算菜钱、算账</p>
+        <div class="calculator">
+          <div class="calc-display" id="calcDisplay">0</div>
+          <div class="calc-grid">
+            <button class="calc-btn clear" data-calc="C">C</button>
+            <button class="calc-btn wide" data-calc="del">删除</button>
+            <button class="calc-btn op" data-calc="+">+</button>
+            <button class="calc-btn" data-calc="7">7</button>
+            <button class="calc-btn" data-calc="8">8</button>
+            <button class="calc-btn" data-calc="9">9</button>
+            <button class="calc-btn op" data-calc="÷">÷</button>
+            <button class="calc-btn" data-calc="4">4</button>
+            <button class="calc-btn" data-calc="5">5</button>
+            <button class="calc-btn" data-calc="6">6</button>
+            <button class="calc-btn op" data-calc="×">×</button>
+            <button class="calc-btn" data-calc="1">1</button>
+            <button class="calc-btn" data-calc="2">2</button>
+            <button class="calc-btn" data-calc="3">3</button>
+            <button class="calc-btn op" data-calc="−">−</button>
+            <button class="calc-btn" data-calc="0">0</button>
+            <button class="calc-btn" data-calc=".">.</button>
+            <button class="calc-btn eq" data-calc="=">=</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- 工具2：大号字体模式 -->
+      <div class="tool-panel" id="fontTool">
+        <h3>大号字体模式</h3>
+        <p class="tool-desc">放大页面文字，阅读更轻松</p>
+        <div class="font-demo">
+          <p class="demo-text">这是一段示例文字。开启大号字体后，整页文字都会变大，方便老年人阅读。您可以随时切换回标准大小。</p>
+        </div>
+        <div class="font-options">
+          <button class="font-opt" data-font-set="normal">标准字体 <span class="fo-size">18px</span></button>
+          <button class="font-opt" data-font-set="large">大号字体 <span class="fo-size">21px</span></button>
+          <button class="font-opt" data-font-set="xlarge">超大号字体 <span class="fo-size">24px</span></button>
+        </div>
+      </div>
+
+      <!-- 工具3：反诈知识小题库 -->
+      <div class="tool-panel">
+        <h3>反诈知识小题库</h3>
+        <p class="tool-desc">答几道题，测测您的防骗能力</p>
+        <div class="quiz-area" id="quizArea">
+          <div class="quiz-progress" id="quizProgress">第 1 / 5 题</div>
+          <div class="quiz-progress-bar"><div class="quiz-progress-fill" id="quizBar"></div></div>
+          <div class="quiz-question" id="quizQuestion"></div>
+          <div class="quiz-options" id="quizOptions"></div>
+          <div class="quiz-feedback" id="quizFeedback"></div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===== 工具使用提示 ===== -->
+<section class="bg-beige">
+  <div class="container">
+    <div class="card" style="display:flex;align-items:center;gap:28px;max-width:920px;margin:0 auto">
+      <svg style="width:72px;height:72px;flex-shrink:0" viewBox="0 0 72 72" fill="none">
+        <circle cx="36" cy="36" r="34" fill="#E6F2EC"/>
+        <path d="M36 12L20 20v14c0 11 8 19 16 22 8-3 16-11 16-22V20z" fill="#FFFFFF" stroke="#4F8E78" stroke-width="2.5"/>
+        <path d="M28 36l6 6 12-12" stroke="#4F8E78" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+        <circle cx="54" cy="20" r="6" fill="#C9A66B" opacity=".85"/>
+      </svg>
+      <div>
+        <h3 style="margin-bottom:8px">温馨提示</h3>
+        <p style="color:var(--ink-mid);font-size:1.05rem;line-height:1.8">这些工具完全免费、无需注册、即开即用，老人也能轻松操作。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 页脚 ===== -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-slogan">响应国家银发经济政策 · 守护居家老年幸福晚年</div>
+    <div class="footer-sub">青耘帮扶站 — 让青春的温度，温暖每一个银发日常</div>
+    <div class="footer-links">
+      <a href="index.html">首页</a>
+      <a href="service.html">服务大厅</a>
+      <a href="policy.html">政策专栏</a>
+      <a href="tools.html">助老工具</a>
+      <a href="volunteer.html">志愿者中心</a>
+      <a href="about.html">项目介绍</a>
+      <a href="contact.html">联系我们</a>
+    </div>
+    <div class="footer-copy">© 2026 青耘帮扶站 · 大学生创新创业大赛参赛项目 · 本网站仅用于赛事展示</div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

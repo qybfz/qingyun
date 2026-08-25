@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>服务大厅 - 青耘帮扶站</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;600;700&family=Noto+Sans+SC:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="service">
+
+<!-- ===== 导航栏 ===== -->
+<header class="site-header">
+  <nav class="nav-bar">
+    <a href="index.html" class="brand">
+      <svg class="brand-logo" viewBox="0 0 44 44" fill="none">
+        <circle cx="22" cy="22" r="21" fill="#E6F2EC"/>
+        <path d="M22 9c-1.2 4.5-4.5 6.8-8 8 3.5 1.2 6.8 3.5 8 8 1.2-4.5 4.5-6.8 8-8-3.5-1.2-6.8-3.5-8-8z" fill="#4F8E78"/>
+        <path d="M13 29c2.5-1.2 5-1.2 9 0s6.5 1.2 9 0" stroke="#4F8E78" stroke-width="2.2" stroke-linecap="round" fill="none"/>
+        <path d="M15 34c1.8-1.2 4-1.2 7 0s5.2 1.2 7 0" stroke="#C9A66B" stroke-width="2.2" stroke-linecap="round" fill="none"/>
+      </svg>
+      青耘帮扶站
+    </a>
+    <div class="nav-menu" id="navMenu">
+      <a href="index.html" data-page="home">首页</a>
+      <a href="service.html" data-page="service" class="active">服务大厅</a>
+      <a href="policy.html" data-page="policy">政策专栏</a>
+      <a href="tools.html" data-page="tools">助老工具</a>
+      <a href="volunteer.html" data-page="volunteer">志愿者中心</a>
+      <a href="about.html" data-page="about">项目介绍</a>
+      <a href="contact.html" data-page="contact">联系我们</a>
+    </div>
+    <div class="nav-actions">
+      <button class="font-toggle" onclick="location.href='tools.html#fontTool'">
+        <svg viewBox="0 0 24 24" fill="none"><path d="M4 7h16M4 12h10M4 17h16" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg>
+        字体大小
+      </button>
+      <button class="nav-toggle" id="navToggle" aria-label="菜单">☰</button>
+    </div>
+  </nav>
+</header>
+
+<!-- ===== 页面标题区 ===== -->
+<section class="page-banner">
+  <div class="container">
+    <h1>服务大厅</h1>
+    <p>一站式社区居家助老服务，大按钮易操作，老人也能轻松使用</p>
+  </div>
+</section>
+
+<!-- ===== 服务模块主体 ===== -->
+<section style="padding:48px 0 72px">
+  <div class="container">
+
+    <!-- 模块一：线上志愿者通话求助 -->
+    <div class="service-module mod-call" id="callModule">
+      <div class="mod-head">
+        <svg class="mod-icon" viewBox="0 0 64 64" fill="none">
+          <circle cx="32" cy="32" r="30" fill="#E6F2EC"/>
+          <path d="M19 21c0-3 2-5 5-5h5l2.5 7-3.5 2c1.5 4 4 6.5 8 8l2-3.5 7 2.5v5c0 3-2 5-5 5-11 0-21-10-21-21z" fill="#4F8E78"/>
+          <path d="M44 20c2.5 1.5 4 4 4 7" stroke="#6FAE9B" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+          <path d="M48 15c4.5 2 7.5 6 7.5 11" stroke="#A4D4C2" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+        </svg>
+        <div>
+          <h2>线上志愿者通话求助</h2>
+          <span class="mod-tag">一键呼叫，即时接通</span>
+        </div>
+      </div>
+      <p class="mod-desc">老人一键发起线上音视频通话，对接大学生志愿者，提供线上咨询、陪伴答疑，操作简单，无需复杂设置。</p>
+      <div class="call-center">
+        <button class="call-btn" id="callBtn">
+          <svg class="call-icon" viewBox="0 0 64 64" fill="none">
+            <path d="M16 18c0-3 2-5 5-5h6l3 8-4 2.5c2 5 5 8 10 10l2.5-4 8 3v6c0 3-2 5-5 5-13 0-25.5-12.5-25.5-25.5z" fill="#fff"/>
+          </svg>
+          <span>一键呼叫志愿者</span>
+        </button>
+        <p class="call-hint">点击按钮即可接通，免费通话，全天候服务</p>
+        <button class="voice-entry" id="voiceBtn">
+          <svg class="mic-icon" viewBox="0 0 24 24" fill="none">
+            <rect x="9" y="3" width="6" height="11" rx="3" fill="#fff"/>
+            <path d="M5 11c0 4 3 7 7 7s7-3 7-7" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round"/>
+            <line x1="12" y1="18" x2="12" y2="21" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+          语音呼叫：说"我要找志愿者"
+        </button>
+      </div>
+      <div class="call-status"></div>
+    </div>
+
+    <!-- 模块二：智能语音提醒 -->
+    <div class="service-module">
+      <div class="mod-head">
+        <svg class="mod-icon" viewBox="0 0 64 64" fill="none">
+          <circle cx="32" cy="36" r="20" fill="#E6F2EC" stroke="#4F8E78" stroke-width="2.6"/>
+          <path d="M32 25v11l7 5" stroke="#4F8E78" stroke-width="3" stroke-linecap="round" fill="none"/>
+          <path d="M15 16l7 7M49 16l-7 7" stroke="#C9A66B" stroke-width="3" stroke-linecap="round"/>
+          <path d="M22 56l-4 4M42 56l4 4" stroke="#6FAE9B" stroke-width="3" stroke-linecap="round"/>
+          <circle cx="32" cy="36" r="2.5" fill="#4F8E78"/>
+        </svg>
+        <div>
+          <h2>智能语音提醒</h2>
+          <span class="mod-tag">到时语音播报，不再忘事</span>
+        </div>
+      </div>
+      <p class="mod-desc">老人可设置吃药提醒、复诊提醒、社区活动通知提醒，到时语音播报，贴心守护日常生活。</p>
+      <div class="reminder-grid">
+        <div class="reminder-item">
+          <svg class="ri-icon" viewBox="0 0 56 56" fill="none">
+            <circle cx="28" cy="28" r="22" fill="#E6F2EC"/>
+            <g transform="rotate(-30 28 28)">
+              <rect x="14" y="22" width="14" height="12" rx="6" fill="#4F8E78"/>
+              <rect x="28" y="22" width="14" height="12" rx="6" fill="#C9A66B"/>
+            </g>
+            <circle cx="22" cy="24" r="2" fill="#fff" opacity=".7"/>
+          </svg>
+          <h4>吃药提醒</h4>
+          <p>按时服药不遗漏</p>
+          <button class="ri-toggle" data-reminder="medicine"><span class="ri-label">点击开启</span></button>
+        </div>
+        <div class="reminder-item">
+          <svg class="ri-icon" viewBox="0 0 56 56" fill="none">
+            <circle cx="28" cy="28" r="22" fill="#E6F2EC"/>
+            <path d="M24 14h8v8h8v8h-8v8h-8v-8h-8v-8h8z" fill="#4F8E78"/>
+            <path d="M24 14h8v3h-8z" fill="#6FAE9B"/>
+          </svg>
+          <h4>复诊提醒</h4>
+          <p>定期复查记心间</p>
+          <button class="ri-toggle" data-reminder="checkup"><span class="ri-label">点击开启</span></button>
+        </div>
+        <div class="reminder-item">
+          <svg class="ri-icon" viewBox="0 0 56 56" fill="none">
+            <circle cx="28" cy="28" r="22" fill="#E6F2EC"/>
+            <rect x="16" y="18" width="24" height="20" rx="3" fill="#fff" stroke="#4F8E78" stroke-width="2"/>
+            <path d="M16 24h24" stroke="#4F8E78" stroke-width="2"/>
+            <path d="M21 14v6M35 14v6" stroke="#C9A66B" stroke-width="2.6" stroke-linecap="round"/>
+            <circle cx="22" cy="31" r="2.4" fill="#6FAE9B"/>
+            <circle cx="28" cy="31" r="2.4" fill="#6FAE9B"/>
+            <circle cx="34" cy="31" r="2.4" fill="#C9A66B"/>
+          </svg>
+          <h4>社区活动</h4>
+          <p>文体活动不错过</p>
+          <button class="ri-toggle" data-reminder="activity"><span class="ri-label">点击开启</span></button>
+        </div>
+      </div>
+      <p class="mod-desc" style="margin-bottom:0">开启后系统将在设定时间语音播报提醒，并可同步至子女手机通知。</p>
+    </div>
+
+    <!-- 模块三：数字适老课堂 -->
+    <div class="service-module" id="classModule">
+      <div class="mod-head">
+        <svg class="mod-icon" viewBox="0 0 64 64" fill="none">
+          <circle cx="32" cy="32" r="30" fill="#E6F2EC"/>
+          <path d="M32 19c-4.5-3-11-4-15-3v27c4-1 10.5 0 15 3 4.5-3 11-4 15-3V16c-4-1-10.5 0-15 3z" fill="#4F8E78"/>
+          <path d="M32 19v27" stroke="#fff" stroke-width="2"/>
+          <path d="M22 25h6M22 31h6" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+        </svg>
+        <div>
+          <h2>数字适老课堂</h2>
+          <span class="mod-tag">图文+短视频，轻松学手机</span>
+        </div>
+      </div>
+      <p class="mod-desc">手机教学、线上挂号教程、老年反诈科普，用图文和短视频形式，手把手教老人跨越数字鸿沟。</p>
+      <div class="class-grid">
+        <div class="class-card">
+          <div class="class-cover" style="background:linear-gradient(135deg,#A4D4C2,#6FAE9B)">
+            <svg class="cc-icon" viewBox="0 0 80 80" fill="none">
+              <rect x="24" y="10" width="32" height="60" rx="6" fill="#fff" stroke="#4F8E78" stroke-width="2.5"/>
+              <rect x="29" y="18" width="22" height="40" rx="2" fill="#E6F2EC"/>
+              <path d="M34 26h12M34 32h12M34 38h7" stroke="#4F8E78" stroke-width="2.5" stroke-linecap="round"/>
+              <circle cx="40" cy="63" r="3" fill="#6FAE9B"/>
+            </svg>
+          </div>
+          <div class="class-body">
+            <h4>智能手机使用教学</h4>
+            <p>微信视频通话、扫码支付、健康码出示等常用操作图文教程</p>
+            <span class="class-tag">图文教程</span>
+            <a href="#" class="btn btn-primary">开始学习</a>
+          </div>
+        </div>
+        <div class="class-card">
+          <div class="class-cover" style="background:linear-gradient(135deg,#E6F2EC,#A4D4C2)">
+            <svg class="cc-icon" viewBox="0 0 80 80" fill="none">
+              <rect x="16" y="26" width="48" height="38" rx="3" fill="#fff" stroke="#4F8E78" stroke-width="2.5"/>
+              <path d="M30 20h20v6H30z" fill="#6FAE9B"/>
+              <path d="M36 38 H44 V42 H52 V50 H44 V54 H36 V50 H28 V42 H36 Z" fill="#4F8E78"/>
+              <rect x="21" y="30" width="5" height="5" fill="#A4D4C2"/>
+              <rect x="54" y="30" width="5" height="5" fill="#A4D4C2"/>
+            </svg>
+          </div>
+          <div class="class-body">
+            <h4>线上预约挂号</h4>
+            <p>手把手教您用手机预约挂号，省去排队烦恼</p>
+            <span class="class-tag">视频教程</span>
+            <a href="#" class="btn btn-primary">开始学习</a>
+          </div>
+        </div>
+        <div class="class-card">
+          <div class="class-cover" style="background:linear-gradient(135deg,#E8D8B5,#C9A66B)">
+            <svg class="cc-icon" viewBox="0 0 80 80" fill="none">
+              <path d="M40 12L16 22v18c0 14 10 24 24 30 14-6 24-16 24-30V22z" fill="#fff" stroke="#4F8E78" stroke-width="2.5"/>
+              <path d="M30 42l8 8 14-16" stroke="#4F8E78" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+            </svg>
+          </div>
+          <div class="class-body">
+            <h4>老年反诈科普</h4>
+            <p>识破保健品骗局、电信诈骗、投资陷阱，守护钱袋子</p>
+            <span class="class-tag">短视频</span>
+            <a href="tools.html#quizArea" class="btn btn-primary">开始学习</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 模块四：便民咨询入口 -->
+    <div class="service-module mod-warm">
+      <div class="mod-head">
+        <svg class="mod-icon" viewBox="0 0 64 64" fill="none">
+          <circle cx="32" cy="32" r="30" fill="#E6F2EC"/>
+          <path d="M17 23h30a4 4 0 014 4v12a4 4 0 01-4 4H30l-9 7v-7h-4a4 4 0 01-4-4V27a4 4 0 014-4z" fill="#4F8E78"/>
+          <path d="M24 30h16M24 36h9" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/>
+        </svg>
+        <div>
+          <h2>便民咨询入口</h2>
+          <span class="mod-tag">专业咨询，答疑解惑</span>
+        </div>
+      </div>
+      <p class="mod-desc">提供陪诊咨询、居家适老化改造咨询，帮老人解决实际困难。</p>
+      <div class="consult-grid">
+        <div class="consult-card">
+          <svg class="cc-icon" viewBox="0 0 64 64" fill="none">
+            <circle cx="18" cy="14" r="7" fill="#F5E0CC"/>
+            <path d="M6 38c0-7 5-12 12-12s12 5 12 12v8H6z" fill="#4F8E78"/>
+            <rect x="30" y="26" width="24" height="20" rx="3" fill="#fff" stroke="#4F8E78" stroke-width="2.5"/>
+            <path d="M38 22h8v4h-8z" fill="#6FAE9B"/>
+            <path d="M42 30v12M36 36h12" stroke="#E8867A" stroke-width="3" stroke-linecap="round"/>
+          </svg>
+          <div>
+            <h4>陪诊咨询</h4>
+            <p>为行动不便老人提供就医陪同咨询，协助挂号、缴费、取药</p>
+            <a href="contact.html" class="btn btn-warm">咨询预约</a>
+          </div>
+        </div>
+        <div class="consult-card">
+          <svg class="cc-icon" viewBox="0 0 64 64" fill="none">
+            <path d="M8 30L32 12l24 18v22H8z" fill="#E6F2EC" stroke="#4F8E78" stroke-width="2.5"/>
+            <rect x="26" y="34" width="12" height="20" fill="#fff" stroke="#4F8E78" stroke-width="2"/>
+            <path d="M14 40h7M14 46h7M43 40h7M43 46h7" stroke="#C9A66B" stroke-width="2.6" stroke-linecap="round"/>
+            <circle cx="44" cy="20" r="4" fill="#E8D8B5"/>
+          </svg>
+          <div>
+            <h4>居家适老化改造咨询</h4>
+            <p>卫生间防滑、扶手安装、灯光改造等适老化改造专业建议</p>
+            <a href="contact.html" class="btn btn-warm">咨询预约</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ===== 页脚 ===== -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-slogan">响应国家银发经济政策 · 守护居家老年幸福晚年</div>
+    <div class="footer-sub">青耘帮扶站 — 让青春的温度，温暖每一个银发日常</div>
+    <div class="footer-links">
+      <a href="index.html">首页</a>
+      <a href="service.html">服务大厅</a>
+      <a href="policy.html">政策专栏</a>
+      <a href="tools.html">助老工具</a>
+      <a href="volunteer.html">志愿者中心</a>
+      <a href="about.html">项目介绍</a>
+      <a href="contact.html">联系我们</a>
+    </div>
+    <div class="footer-copy">© 2026 青耘帮扶站 · 大学生创新创业大赛参赛项目 · 本网站仅用于赛事展示</div>
+  </div>
+</footer>
+
+<!-- ===== 通话弹窗 ===== -->
+<div class="modal-overlay" id="callModal">
+  <div class="modal-box">
+    <svg class="modal-icon" viewBox="0 0 80 80" fill="none">
+      <circle cx="40" cy="40" r="36" fill="#E6F2EC"/>
+      <path d="M24 28c0-3 2-5 5-5h6l3 8-4 2.5c2 5 5 8 10 10l2.5-4 8 3v6c0 3-2 5-5 5-13 0-25.5-12.5-25.5-25.5z" fill="#4F8E78"/>
+      <path d="M52 20c3 1.5 5 4 5 7" stroke="#6FAE9B" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+      <path d="M57 14c4.5 2 7.5 6 7.5 11" stroke="#A4D4C2" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+    </svg>
+    <h3>正在为您接通</h3>
+    <p>正在连接大学生志愿者，请保持网络畅通，稍候片刻…</p>
+    <div class="call-status" id="callStatus"><span id="callStatusText"></span></div>
+    <div style="display:flex;gap:16px;justify-content:center;margin-top:12px">
+      <button class="btn btn-warm" id="callEnd">挂断</button>
+      <button class="btn btn-ghost" onclick="showToast('已静音')">静音</button>
+    </div>
+  </div>
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>

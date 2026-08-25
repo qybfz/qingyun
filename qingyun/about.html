@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>项目介绍 - 青耘帮扶站</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;600;700&family=Noto+Sans+SC:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="about">
+
+<!-- ===== 导航栏 ===== -->
+<header class="site-header">
+  <nav class="nav-bar">
+    <a href="index.html" class="brand">
+      <svg class="brand-logo" viewBox="0 0 44 44" fill="none">
+        <circle cx="22" cy="22" r="21" fill="#E6F2EC"/>
+        <path d="M22 9c-1.2 4.5-4.5 6.8-8 8 3.5 1.2 6.8 3.5 8 8 1.2-4.5 4.5-6.8 8-8-3.5-1.2-6.8-3.5-8-8z" fill="#4F8E78"/>
+        <path d="M13 29c2.5-1.2 5-1.2 9 0s6.5 1.2 9 0" stroke="#4F8E78" stroke-width="2.2" stroke-linecap="round" fill="none"/>
+        <path d="M15 34c1.8-1.2 4-1.2 7 0s5.2 1.2 7 0" stroke="#C9A66B" stroke-width="2.2" stroke-linecap="round" fill="none"/>
+      </svg>
+      青耘帮扶站
+    </a>
+    <div class="nav-menu" id="navMenu">
+      <a href="index.html" data-page="home">首页</a>
+      <a href="service.html" data-page="service">服务大厅</a>
+      <a href="policy.html" data-page="policy">政策专栏</a>
+      <a href="tools.html" data-page="tools">助老工具</a>
+      <a href="volunteer.html" data-page="volunteer">志愿者中心</a>
+      <a href="about.html" data-page="about" class="active">项目介绍</a>
+      <a href="contact.html" data-page="contact">联系我们</a>
+    </div>
+    <div class="nav-actions">
+      <button class="font-toggle" onclick="location.href='tools.html#fontTool'">
+        <svg viewBox="0 0 24 24" fill="none"><path d="M4 7h16M4 12h10M4 17h16" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg>
+        字体大小
+      </button>
+      <button class="nav-toggle" id="navToggle" aria-label="菜单">☰</button>
+    </div>
+  </nav>
+</header>
+
+<!-- ===== 页面标题区 ===== -->
+<section class="page-banner">
+  <div class="container">
+    <h1>项目介绍</h1>
+    <p>青耘帮扶站 — 扎根社区的银发助老帮扶项目</p>
+  </div>
+</section>
+
+<!-- ===== 项目背景 ===== -->
+<section>
+  <div class="container">
+    <div class="section-head">
+      <span class="section-eyebrow">BACKGROUND</span>
+      <h2 class="section-title">项目背景</h2>
+      <p class="section-desc">应对人口老龄化，发展银发经济，让助老服务真正落地社区。</p>
+    </div>
+    <div class="volunteer-info">
+      <div class="hero-art">
+        <svg viewBox="0 0 520 440" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="260" cy="220" r="200" fill="#E6F2EC" opacity=".55"/>
+          <circle cx="260" cy="220" r="158" fill="#FFFFFF" opacity=".5"/>
+          <path d="M70 310c35-28 68-28 100 0 38-32 72-32 110 0 32-26 62-26 94 0v36H70z" fill="#A4D4C2" opacity=".5"/>
+          <path d="M95 318c28-20 55-20 82 0 32-24 58-24 90 0 26-20 52-20 78 0v28H95z" fill="#6FAE9B" opacity=".4"/>
+          <circle cx="410" cy="108" r="34" fill="#E8D8B5" opacity=".75"/>
+          <!-- 老人 -->
+          <g transform="translate(140,158)">
+            <path d="M30 112c0-30 18-50 46-50s46 20 46 50z" fill="#6FAE9B"/>
+            <circle cx="76" cy="48" r="27" fill="#F0DCC4"/>
+            <path d="M50 42c4-22 19-28 30-28 15 0 24 9 27 24-7-7-16-9-27-9-13 0-22 4-30 13z" fill="#E8E0D0"/>
+            <circle cx="66" cy="50" r="2.8" fill="#6B7670"/>
+            <circle cx="86" cy="50" r="2.8" fill="#6B7670"/>
+            <path d="M68 60c3 4 13 4 16 0" stroke="#6B7670" stroke-width="2.2" stroke-linecap="round" fill="none"/>
+            <circle cx="62" cy="56" r="4.5" fill="#F2B8A0" opacity=".5"/>
+            <circle cx="90" cy="56" r="4.5" fill="#F2B8A0" opacity=".5"/>
+            <line x1="46" y1="102" x2="28" y2="146" stroke="#C9A66B" stroke-width="5.5" stroke-linecap="round"/>
+            <path d="M24 144c0-4 4-7 9-7s9 3 9 7" stroke="#C9A66B" stroke-width="4.5" fill="none" stroke-linecap="round"/>
+          </g>
+          <!-- 志愿者 -->
+          <g transform="translate(280,178)">
+            <path d="M28 98c0-26 16-44 42-44s42 18 42 44z" fill="#4F8E78"/>
+            <circle cx="70" cy="40" r="23" fill="#F5E0CC"/>
+            <path d="M47 34c2-17 15-23 26-23 13 0 21 9 23 21-6-5-13-7-23-7-11 0-19 3-26 9z" fill="#4A3C2A"/>
+            <circle cx="61" cy="42" r="2.8" fill="#3A4640"/>
+            <circle cx="79" cy="42" r="2.8" fill="#3A4640"/>
+            <path d="M63 51c2 3 9 3 11 0" stroke="#3A4640" stroke-width="2.2" stroke-linecap="round" fill="none"/>
+            <circle cx="56" cy="48" r="3.8" fill="#F2B8A0" opacity=".5"/>
+            <circle cx="84" cy="48" r="3.8" fill="#F2B8A0" opacity=".5"/>
+            <path d="M40 86c-4-15 5-28 22-30" stroke="#F5E0CC" stroke-width="10" stroke-linecap="round" fill="none"/>
+          </g>
+          <!-- 爱心 -->
+          <g transform="translate(243,198)">
+            <path d="M0 9C0 3 3 0 8 0c5 0 8 3 8 9 0 9-8 18-8 18S0 18 0 9z" fill="#E8867A" opacity=".9"/>
+            <path d="M3 10C3 6 5 4 8 4" stroke="#fff" stroke-width="1.6" stroke-linecap="round" fill="none" opacity=".6"/>
+          </g>
+          <path d="M120 362c4-8 8-8 12 0M150 362c4-8 8-8 12 0M345 362c4-8 8-8 12 0M375 362c4-8 8-8 12 0" stroke="#6FAE9B" stroke-width="3" stroke-linecap="round" opacity=".6"/>
+          <path d="M180 88c9-2 17 0 21 9-9 2-17 0-21-9z" fill="#6FAE9B" opacity=".6"/>
+          <path d="M330 68c-7 4-11 13-6 21 6-4 11-13 6-21z" fill="#A4D4C2" opacity=".6"/>
+        </svg>
+      </div>
+      <div>
+        <p style="margin-bottom:22px;font-size:1.08rem;color:var(--ink-mid)">截至2025年底，我国60岁及以上老年人口已超过3.2亿，老龄化程度持续加深。2026年国务院常务会议研究推进银发经济和养老服务发展，《扩大消费"十五五"规划》专章部署扩大养老消费，为社区助老服务提供了坚实政策支撑。</p>
+        <p style="margin-bottom:32px;font-size:1.08rem;color:var(--ink-mid)">然而，居家照护资源紧缺、老年人数字鸿沟、空巢老人精神孤独、养老服务供给失衡等现实痛点依然突出。青耘帮扶站应运而生，聚焦社区居家老年人，以"数字适老+陪伴服务+反诈科普"为核心，打造普惠、可及、有温度的帮扶平台。</p>
+        <div class="hero-stats">
+          <div><div class="num">3.2亿+</div><div class="lbl">老年人口</div></div>
+          <div><div class="num">4大</div><div class="lbl">核心服务</div></div>
+          <div><div class="num">十五五</div><div class="lbl">规划支撑</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 团队介绍 ===== -->
+<section class="bg-beige">
+  <div class="container">
+    <div class="section-head">
+      <span class="section-eyebrow">OUR TEAM</span>
+      <h2 class="section-title">团队介绍</h2>
+      <p class="section-desc">职教大学生创新创业团队，跨专业协同，扎根社区实践。</p>
+    </div>
+    <div class="team-grid">
+      <div class="team-member">
+        <svg class="tm-avatar" viewBox="0 0 96 96" fill="none">
+          <circle cx="48" cy="48" r="46" fill="#E6F2EC"/>
+          <circle cx="48" cy="48" r="46" stroke="#A4D4C2" stroke-width="2" fill="none"/>
+          <path d="M24 80c0-14 10-24 24-24s24 10 24 24z" fill="#4F8E78"/>
+          <circle cx="48" cy="40" r="14" fill="#F0DCC4"/>
+          <path d="M36 36c2-10 8-14 12-14 6 0 10 4 11 11-3-3-6-4-11-4-5 0-9 2-12 7z" fill="#E8E0D0"/>
+          <circle cx="43" cy="40" r="2" fill="#6B7670"/>
+          <circle cx="53" cy="40" r="2" fill="#6B7670"/>
+          <path d="M44 46c2 2 6 2 8 0" stroke="#6B7670" stroke-width="1.6" stroke-linecap="round" fill="none"/>
+          <circle cx="40" cy="44" r="2.5" fill="#F2B8A0" opacity=".5"/>
+          <circle cx="56" cy="44" r="2.5" fill="#F2B8A0" opacity=".5"/>
+        </svg>
+        <h4>跨专业团队</h4>
+        <div class="tm-role">社工+康养+电商+传媒</div>
+        <p>团队成员涵盖社会工作、护理康养、电子商务、数字媒体等专业方向，能力互补，兼顾人文关怀与专业服务。</p>
+      </div>
+      <div class="team-member">
+        <svg class="tm-avatar" viewBox="0 0 96 96" fill="none">
+          <circle cx="48" cy="48" r="46" fill="#E8D8B5"/>
+          <circle cx="48" cy="48" r="46" stroke="#C9A66B" stroke-width="2" fill="none"/>
+          <path d="M24 80c0-14 10-24 24-24s24 10 24 24z" fill="#C9A66B"/>
+          <circle cx="48" cy="40" r="14" fill="#F0DCC4"/>
+          <path d="M36 36c2-10 8-14 12-14 6 0 10 4 11 11-3-3-6-4-11-4-5 0-9 2-12 7z" fill="#E8E0D0"/>
+          <circle cx="43" cy="40" r="2" fill="#6B7670"/>
+          <circle cx="53" cy="40" r="2" fill="#6B7670"/>
+          <path d="M44 46c2 2 6 2 8 0" stroke="#6B7670" stroke-width="1.6" stroke-linecap="round" fill="none"/>
+          <circle cx="40" cy="44" r="2.5" fill="#F2B8A0" opacity=".5"/>
+          <circle cx="56" cy="44" r="2.5" fill="#F2B8A0" opacity=".5"/>
+        </svg>
+        <h4>职教创新创业</h4>
+        <div class="tm-role">技能型人才培养</div>
+        <p>依托职业教育培养的技能型人才，落地执行力强，将课堂所学转化为真实的社区服务。</p>
+      </div>
+      <div class="team-member">
+        <svg class="tm-avatar" viewBox="0 0 96 96" fill="none">
+          <circle cx="48" cy="48" r="46" fill="#F6CFC8"/>
+          <circle cx="48" cy="48" r="46" stroke="#E8867A" stroke-width="2" fill="none"/>
+          <path d="M24 80c0-14 10-24 24-24s24 10 24 24z" fill="#E8867A"/>
+          <circle cx="48" cy="40" r="14" fill="#F0DCC4"/>
+          <path d="M36 36c2-10 8-14 12-14 6 0 10 4 11 11-3-3-6-4-11-4-5 0-9 2-12 7z" fill="#E8E0D0"/>
+          <circle cx="43" cy="40" r="2" fill="#6B7670"/>
+          <circle cx="53" cy="40" r="2" fill="#6B7670"/>
+          <path d="M44 46c2 2 6 2 8 0" stroke="#6B7670" stroke-width="1.6" stroke-linecap="round" fill="none"/>
+          <circle cx="40" cy="44" r="2.5" fill="#C9A66B" opacity=".5"/>
+          <circle cx="56" cy="44" r="2.5" fill="#C9A66B" opacity=".5"/>
+        </svg>
+        <h4>公益初心驱动</h4>
+        <div class="tm-role">社会价值为先</div>
+        <p>以公益为底色，商业可持续为支撑，让助老服务既有温度又能长期运营。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 竞争优势 ===== -->
+<section>
+  <div class="container">
+    <div class="section-head">
+      <span class="section-eyebrow">ADVANTAGE</span>
+      <h2 class="section-title">竞争优势</h2>
+      <p class="section-desc">对比传统养老模式，青耘帮扶站以"温度+落地+可持续"为核心竞争力。</p>
+    </div>
+    <div class="adv-table">
+      <table>
+        <thead>
+          <tr>
+            <th>对比维度</th>
+            <th>传统养老机构</th>
+            <th>线上养老平台</th>
+            <th>普通社区公益站点</th>
+            <th class="highlight-th">青耘帮扶站</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>服务触达</td>
+            <td>需到院，距离远</td>
+            <td>纯线上，老人难操作</td>
+            <td>覆盖有限，不主动</td>
+            <td class="highlight">社区驻点+上门，零距离触达</td>
+          </tr>
+          <tr>
+            <td>成本门槛</td>
+            <td>床位费高，负担重</td>
+            <td>付费门槛，渗透低</td>
+            <td>依赖捐赠，不稳定</td>
+            <td class="highlight">轻资产+公益底色，普惠可及</td>
+          </tr>
+          <tr>
+            <td>情感温度</td>
+            <td>标准化，缺陪伴</td>
+            <td>无面对面交互</td>
+            <td>有温度但服务单一</td>
+            <td class="highlight">一对一陪伴，情感+服务并重</td>
+          </tr>
+          <tr>
+            <td>可持续性</td>
+            <td>重资产，回报周期长</td>
+            <td>流量导向，留存差</td>
+            <td>资金单一，难持续</td>
+            <td class="highlight">公益+商业双轮，自我造血</td>
+          </tr>
+          <tr>
+            <td>团队优势</td>
+            <td>专业但成本高</td>
+            <td>技术驱动，缺人文</td>
+            <td>志愿为主，专业弱</td>
+            <td class="highlight">大学生+职教，活力+专业双优</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="adv-points">
+      <div class="adv-point">
+        <svg class="ap-icon" viewBox="0 0 60 60" fill="none">
+          <path d="M30 6L10 14v16c0 11 9 20 20 24 11-4 20-13 20-24V14z" fill="#E6F2EC" stroke="#4F8E78" stroke-width="2"/>
+          <path d="M21 30c3-3 7-3 10 0 3-3 7-3 10 0" stroke="#6FAE9B" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+          <path d="M24 36l5 5 8-10" stroke="#4F8E78" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+        </svg>
+        <h4>政策贴合度高</h4>
+        <p>精准对接2026年银发经济政策数字适老化、反诈、居家助老要求。</p>
+      </div>
+      <div class="adv-point">
+        <svg class="ap-icon" viewBox="0 0 60 60" fill="none">
+          <path d="M8 50V26l12-10 12 10v24z" fill="#E6F2EC" stroke="#4F8E78" stroke-width="2"/>
+          <rect x="12" y="32" width="5" height="7" fill="#6FAE9B"/>
+          <rect x="21" y="32" width="5" height="7" fill="#6FAE9B"/>
+          <path d="M32 50V30l10-7 10 7v20z" fill="#A4D4C2" stroke="#4F8E78" stroke-width="2"/>
+          <rect x="36" y="36" width="4" height="6" fill="#fff"/>
+          <rect x="44" y="36" width="4" height="6" fill="#fff"/>
+          <path d="M6 50h48" stroke="#4F8E78" stroke-width="2" stroke-linecap="round"/>
+        </svg>
+        <h4>学生团队落地</h4>
+        <p>大学生+职教生组合，活力足成本低，对接社区实地调研实践。</p>
+      </div>
+      <div class="adv-point">
+        <svg class="ap-icon" viewBox="0 0 60 60" fill="none">
+          <path d="M30 8c-9 0-16 7-16 16 0 11 16 28 16 28s16-17 16-28c0-9-7-16-16-16z" fill="#E6F2EC" stroke="#4F8E78" stroke-width="2"/>
+          <circle cx="30" cy="24" r="7" fill="#4F8E78"/>
+          <circle cx="30" cy="24" r="3" fill="#fff"/>
+        </svg>
+        <h4>扎根社区模式</h4>
+        <p>以社区为最小运营单元，可标准化复制，快速规模化铺开。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 落地调研 ===== -->
+<section class="bg-green">
+  <div class="container">
+    <div class="section-head">
+      <span class="section-eyebrow">RESEARCH</span>
+      <h2 class="section-title">落地调研</h2>
+      <p class="section-desc">深入社区一线，了解真实需求，让服务精准有效。</p>
+    </div>
+    <div class="record-list">
+      <div class="record-item">
+        <div class="ri-badge">
+          <svg viewBox="0 0 32 32" fill="none" width="32" height="32">
+            <rect x="5" y="5" width="14" height="20" rx="2" fill="#fff" stroke="#4F8E78" stroke-width="2"/>
+            <path d="M8 11h6M8 15h6M8 19h4" stroke="#6FAE9B" stroke-width="1.8" stroke-linecap="round"/>
+            <circle cx="22" cy="20" r="5.5" fill="#fff" stroke="#4F8E78" stroke-width="2"/>
+            <line x1="26" y1="24.5" x2="29" y2="27.5" stroke="#4F8E78" stroke-width="2.2" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <div class="ri-info">
+          <div class="ri-title">调研覆盖</div>
+          <div class="ri-meta">走访本地8个社区，访谈200余位老年人，形成《社区银发群体需求调研报告》</div>
+        </div>
+        <div class="ri-hours">8个社区</div>
+      </div>
+      <div class="record-item">
+        <div class="ri-badge">
+          <svg viewBox="0 0 32 32" fill="none" width="32" height="32">
+            <rect x="5" y="5" width="22" height="22" rx="3" fill="#fff" stroke="#4F8E78" stroke-width="2"/>
+            <rect x="9" y="17" width="3.5" height="6" fill="#6FAE9B"/>
+            <rect x="14.5" y="13" width="3.5" height="10" fill="#4F8E78"/>
+            <rect x="20" y="9" width="3.5" height="14" fill="#C9A66B"/>
+          </svg>
+        </div>
+        <div class="ri-info">
+          <div class="ri-title">核心发现</div>
+          <div class="ri-meta">78%老人有数字技能学习需求，65%空巢老人希望定期陪伴，52%曾遭遇或差点遭遇诈骗</div>
+        </div>
+        <div class="ri-hours">3项核心</div>
+      </div>
+      <div class="record-item">
+        <div class="ri-badge">
+          <svg viewBox="0 0 32 32" fill="none" width="32" height="32">
+            <circle cx="16" cy="16" r="12" fill="#fff" stroke="#4F8E78" stroke-width="2"/>
+            <path d="M10.5 16.5l4 4 7-8.5" stroke="#4F8E78" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+          </svg>
+        </div>
+        <div class="ri-info">
+          <div class="ri-title">服务验证</div>
+          <div class="ri-meta">已在2个试点社区开展数字课堂、陪伴服务、反诈宣讲，服务老人300余人次</div>
+        </div>
+        <div class="ri-hours">300+人次</div>
+      </div>
+      <div class="record-item">
+        <div class="ri-badge">
+          <svg viewBox="0 0 32 32" fill="none" width="32" height="32">
+            <circle cx="16" cy="16" r="12" fill="#fff" stroke="#E8867A" stroke-width="2"/>
+            <path d="M16 22.5s-6.5-3.8-6.5-8.5c0-2.8 2-4.7 4.2-4.7 1.4 0 2.4.8 2.8 1.9.4-1.1 1.4-1.9 2.8-1.9 2.2 0 4.2 1.9 4.2 4.7 0 4.7-6.5 8.5-6.5 8.5z" fill="#E8867A"/>
+          </svg>
+        </div>
+        <div class="ri-info">
+          <div class="ri-title">用户反馈</div>
+          <div class="ri-meta">老人满意度达95%，"学会了视频通话，能和外孙见面了"等真实好评</div>
+        </div>
+        <div class="ri-hours">满意度95%</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 引导区域 ===== -->
+<section class="bg-beige">
+  <div class="container">
+    <div class="section-head">
+      <span class="section-eyebrow">GET STARTED</span>
+      <h2 class="section-title">让温暖走进每一个银发日常</h2>
+      <p class="section-desc">青耘帮扶站，以青春之力，守护社区老年人的幸福晚年。欢迎体验我们的服务，或与我们取得联系。</p>
+    </div>
+    <div style="display:flex;justify-content:center;gap:18px;flex-wrap:wrap">
+      <a href="service.html" class="btn btn-primary btn-lg">进入服务大厅</a>
+      <a href="contact.html" class="btn btn-ghost btn-lg">联系我们</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 页脚 ===== -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-slogan">响应国家银发经济政策 · 守护居家老年幸福晚年</div>
+    <div class="footer-sub">青耘帮扶站 — 让青春的温度，温暖每一个银发日常</div>
+    <div class="footer-links">
+      <a href="index.html">首页</a>
+      <a href="service.html">服务大厅</a>
+      <a href="policy.html">政策专栏</a>
+      <a href="tools.html">助老工具</a>
+      <a href="volunteer.html">志愿者中心</a>
+      <a href="about.html">项目介绍</a>
+      <a href="contact.html">联系我们</a>
+    </div>
+    <div class="footer-copy">© 2026 青耘帮扶站 · 大学生创新创业大赛参赛项目 · 本网站仅用于赛事展示</div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
